@@ -57,4 +57,4 @@ If the tab does not fit well into the neck, trim it until it fits without foldin
 
 ### Pico Balloon Flights by Our Customers
 
-* [Brian N6CVO - 20-Jul-2019](http://www.qrp-labs.com/lightaprs/n6cvo11.html)
+* Mark KB0MC - 01-Sep-2019 **[(Live Tracking)](https://aprs.fi/#!mt=roadmap&z=11&call=a%2FKB0MC-4&timerange=604800&tail=604800)**
