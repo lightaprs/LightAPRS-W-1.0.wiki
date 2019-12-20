@@ -4,7 +4,7 @@ If you want to launch a pico balloon and circumnavigate around the world, follow
 
 * **A tracker.** We recommend [LightAPRS](http://shop.qrp-labs.com/lightaprs) :)
 * **A lightweight solar panel** (min 4.5V) We recommmend PowerFilm (only 1.5 grams) [https://www.amazon.com/PowerFilm-Solar-OEM-Module-MPT4-8-75/dp/B00D97SI64/](https://www.amazon.com/PowerFilm-Solar-OEM-Module-MPT4-8-75/dp/B00D97SI64/)
-* **Super capacitors.** Optimum capacity for super caps is 3V 3.3F or 5F (especially for winter). Get two and connect them in series. [https://www.mouser.com/ProductDetail/AVX/SCCR20E335PRB?qs=sGAEpiMZZMuDCPMZUZ%252BYl6pWnZvuEsiE2gaRVMyJvFA%3D](https://www.mouser.com/ProductDetail/AVX/SCCR20E335PRB?qs=sGAEpiMZZMuDCPMZUZ%252BYl6pWnZvuEsiE2gaRVMyJvFA%3D)
+* **Super capacitors.** Optimum capacity for super caps is 3V 5F (especially for winter). Get two and connect them in series. [https://www.mouser.com/ProductDetail/AVX/SCCR20E335PRB?qs=sGAEpiMZZMuDCPMZUZ%252BYl6pWnZvuEsiE2gaRVMyJvFA%3D](https://www.mouser.com/ProductDetail/AVX/SCCR20E335PRB?qs=sGAEpiMZZMuDCPMZUZ%252BYl6pWnZvuEsiE2gaRVMyJvFA%3D)
 
 ![](https://i0.wp.com/www.hakkican.com/wp-content/uploads/2019/02/LightAPRS-Prototype-LAF2-2.jpg?w=512&ssl=1)
 
