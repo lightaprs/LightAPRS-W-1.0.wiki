@@ -17,6 +17,10 @@ If you want to launch a pico balloon and circumnavigate around the world, follow
 
 ![](https://picoballoonist.files.wordpress.com/2018/05/pico-balloonist-pbf11-seffaf-balon.jpg?w=640&h=853)
 
+* **SBS-13.** If you are looking for a professional envelope for higher altitudes (up to 14.000 meters) than check out [Scientific Balloons Solutions](https://www.scientificballoonsolutions.com/products/) products. 
+
+[![](http://img.youtube.com/vi/A8XgT2lk1U4/0.jpg)](https://www.youtube.com/watch?v=A8XgT2lk1U4 "W5KUB High Altitude Pico Balloon Launch")
+
 * **A Heat Sealer**. For welding balloons to each other and seal the filling tubes. [https://www.amazon.com/Flexzion-200mm-Impulse-Sealer-Replacement/dp/B011TS3UWQ](https://www.amazon.com/Flexzion-200mm-Impulse-Sealer-Replacement/dp/B011TS3UWQ)
 
 * **A Large Bulldog Binder Paper Clips**. To temporarily seal the tube before heat sealing. [https://www.amazon.com/Coideal-Bulldog-Binder-Drawings-Kitchen/dp/B07DGWY474](https://www.amazon.com/Coideal-Bulldog-Binder-Drawings-Kitchen/dp/B07DGWY474)
@@ -61,4 +65,4 @@ If the tab does not fit well into the neck, trim it until it fits without foldin
 
 ### Pico Balloon Flights by Our Customers
 
-* Mark KB0MC - 01-Sep-2019 **[(Live Tracking)](https://aprs.fi/#!mt=roadmap&z=11&call=a%2FKB0MC-4&timerange=604800&tail=604800)**
+* [(Tom W5KUB - 27-Jan-2020)](https://www.facebook.com/groups/279273778772594/) **[(APRS Tracking)](https://aprs.fi/#!mt=roadmap&z=11&call=a%2FW5KUB-11&timerange=604800&tail=604800)** **[(WSPR Tracking)](https://aprs.fi/#!mt=roadmap&z=11&call=a%2FW5KUB-10&timerange=604800&tail=604800)**
