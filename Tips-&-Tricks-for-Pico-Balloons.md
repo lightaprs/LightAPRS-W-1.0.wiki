@@ -4,7 +4,7 @@ If you want to launch a pico balloon and circumnavigate around the world, follow
 
 * **A tracker.** We recommend [LightAPRS](http://shop.qrp-labs.com/lightaprs) :)
 
-* **A lightweight solar panel without UV protection / convenient for 9.000meters floating altitude** (min 4.5V) (only 1.5 grams) [https://www.amazon.com/PowerFilm-Solar-OEM-Module-MPT4-8-75/dp/B00D97SI64/](https://www.amazon.com/PowerFilm-Solar-OEM-Module-MPT4-8-75/dp/B00D97SI64/)
+* **A lightweight solar panel without UV protection / convenient for 9.000meters floating altitude** (min 4.5V) (only 1.5 grams) [https://www.powerfilmsolar.com/products/electronic-component-solar-panels/mpt4-8-75](https://www.powerfilmsolar.com/products/electronic-component-solar-panels/mpt4-8-75)
 
 * **Solar panel with UV protection / convenient for 13.000 meters floating altitude** (min 4.5V) (4.8 grams) [https://www.powerfilmsolar.com/products/electronic-component-solar-panels/mpt4-8-75](https://www.powerfilmsolar.com/products/electronic-component-solar-panels/mpt4-8-75)
 
