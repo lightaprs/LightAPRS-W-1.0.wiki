@@ -6,7 +6,7 @@ If you want to launch a pico balloon and circumnavigate around the world, follow
 
 * **A lightweight solar panel without UV protection / convenient for 9.000meters floating altitude** (min 4.5V) (only 1.5 grams) [https://www.amazon.com/PowerFilm-Solar-OEM-Module-MPT4-8-75/dp/B00D97SI64/](https://www.amazon.com/PowerFilm-Solar-OEM-Module-MPT4-8-75/dp/B00D97SI64/)
 
-* **Solar panel with UV protection / convenient for 13.000 meters floating altitude** (min 4.5V) (4.8 grams) [https://www.sparkfun.com/products/14800](https://www.sparkfun.com/products/14800)
+* **Solar panel with UV protection / convenient for 13.000 meters floating altitude** (min 4.5V) (4.8 grams) [https://www.powerfilmsolar.com/products/electronic-component-solar-panels/mpt4-8-75](https://www.powerfilmsolar.com/products/electronic-component-solar-panels/mpt4-8-75)
 
 * **Super capacitors.** Optimum capacity for super caps is 3V 5F (especially for winter). Get two and connect them in series. [https://www.mouser.com/ProductDetail/AVX/SCCR20E335PRB?qs=sGAEpiMZZMuDCPMZUZ%252BYl6pWnZvuEsiE2gaRVMyJvFA%3D](https://www.mouser.com/ProductDetail/AVX/SCCR20E335PRB?qs=sGAEpiMZZMuDCPMZUZ%252BYl6pWnZvuEsiE2gaRVMyJvFA%3D)
 
