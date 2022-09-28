@@ -2,7 +2,7 @@ If you want to launch a pico balloon and circumnavigate around the world, follow
 
 ### Required Tools & Materials
 
-* **A tracker.** We recommend [LightAPRS](http://shop.qrp-labs.com/lightaprs) :)
+* **A tracker.** We recommend [LightAPRS-W](http://shop.qrp-labs.com/aprs) :)
 
 * **A lightweight solar panel** https://www.digikey.com/en/products/detail/powerfilm-inc/MPT4-8-75/9559471
 
